@@ -14,5 +14,5 @@ router_policy:
 
 switch_policy:
   critical_vlan:
-    id: 552
-    name: GUARDIAN_052 
+    id: 502
+    name: GUARDIAN_052

@@ -25,12 +25,12 @@
       notify: Save Running Config
 
     - name: GS-03 Ensure Loopback is Up
-      cisco.ios.ios_interfaces:
+      cisco.ios.ios_config:
         config:
           - name: "{{ router_policy.loopback.name }}"
             enabled: true
         state: merged
-      notify: Save Running Config
+
   handlers:
     - name: Save Running Config
       cisco.ios.ios_command:
@@ -60,6 +60,7 @@
         lines:
           - name {{ switch_policy.critical_vlan.name }}
       notify: Save Running Config
+      when: inventory_hostname == "S1"
   handlers:
     - name: Save Running Config
       cisco.ios.ios_command:
