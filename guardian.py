@@ -493,7 +493,7 @@ def process_incidents(results, incidents, max_attempts):
                 details
             )
 
-    return
+    return 
 
 
 # MEMBACA INVENTORY
@@ -566,7 +566,7 @@ def main():
     try:
         while True:
             cycle += 1
-
+            
             print(f"\n=== CYCLE {cycle} ===")
 
             results, elapsed = poll_all(devices, policy, cycle)

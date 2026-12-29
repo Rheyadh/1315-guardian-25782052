@@ -24,13 +24,6 @@
           - description {{ router_policy.loopback.description }}
       notify: Save Running Config
 
-    - name: GS-03 Ensure Loopback is Up
-      cisco.ios.ios_config:
-        config:
-          - name: "{{ router_policy.loopback.name }}"
-            enabled: true
-        state: merged
-
   handlers:
     - name: Save Running Config
       cisco.ios.ios_command:

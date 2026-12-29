@@ -1,0 +1,69 @@
+timestamp,device,event,attempts,recovery_seconds,details
+2026-12-21 12:08:37,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-21 12:08:37,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-21 12:08:56,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-21 12:09:11,S4,RECOVERED,1,33.9,Device is COMPLIANT again
+2026-12-21 12:25:03,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-21 12:25:03,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-21 12:25:19,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-21 12:25:34,S4,RECOVERED,1,31.16,Device is COMPLIANT again
+2026-12-21 12:33:23,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-21 12:33:23,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-21 12:33:39,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-21 12:33:54,S4,VERIFIED_RECOVERED,1,30.95,Device is COMPLIANT again
+2026-12-27 14:31:01,S1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 14:31:01,S1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 14:31:10,S1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 14:31:25,S1,AUTO-HEAL,2,,Ansible remediation started
+2026-12-27 14:31:33,S1,HEAL RESULT,2,,Ansible completed; waiting for verification
+2026-12-27 14:31:48,S1,AUTO-HEAL,3,,Ansible remediation started
+2026-12-27 14:31:56,S1,HEAL RESULT,3,,Ansible completed; waiting for verification
+2026-12-27 14:32:11,S1,ESCALATE,3,,Maximum healing attempts reached
+2026-12-27 16:19:29,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:19:29,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:19:41,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 16:19:55,S4,VERIFIED_RECOVERED,1,26.12,Device is COMPLIANT again
+2026-12-27 16:33:36,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:33:36,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:33:45,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 16:34:00,S4,VERIFIED_RECOVERED,1,23.74,Device is COMPLIANT again
+2026-12-27 16:40:37,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:40:37,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:40:48,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 16:41:04,S4,VERIFIED_RECOVERED,1,27.2,Device is COMPLIANT again
+2026-12-27 16:42:21,R1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:42:21,R1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:42:33,R1,HEAL RESULT,1,,Ansible returned exit code 2
+2026-12-27 16:42:48,R1,VERIFIED_RECOVERED,1,26.94,Device is COMPLIANT again
+2026-12-27 16:45:38,R1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:45:38,R1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:45:51,R1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 16:46:06,R1,VERIFIED_RECOVERED,1,28.91,Device is COMPLIANT again
+2026-12-27 16:46:36,S1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-27 16:46:36,S1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-27 16:46:48,S1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-27 16:47:03,S1,VERIFIED_RECOVERED,1,26.81,Device is COMPLIANT again
+2026-12-29 15:16:23,R1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:16:23,S1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:16:23,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:16:23,R1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:16:23,S1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:16:23,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:16:49,R1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:16:49,S1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:16:49,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:17:04,R1,VERIFIED_RECOVERED,1,41.07,Device is COMPLIANT again
+2026-12-29 15:17:04,S1,VERIFIED_RECOVERED,1,41.07,Device is COMPLIANT again
+2026-12-29 15:17:04,S4,VERIFIED_RECOVERED,1,41.07,Device is COMPLIANT again
+2026-12-29 15:17:28,R1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:17:28,R1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:17:39,R1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:17:54,R1,VERIFIED_RECOVERED,1,26.59,Device is COMPLIANT again
+2026-12-29 15:18:09,S1,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:18:09,S1,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:18:23,S1,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:18:38,S1,VERIFIED_RECOVERED,1,28.59,Device is COMPLIANT again
+2026-12-29 15:18:53,S4,INCIDENT OPEN,0,,Configuration drift detected
+2026-12-29 15:18:53,S4,AUTO-HEAL,1,,Ansible remediation started
+2026-12-29 15:19:03,S4,HEAL RESULT,1,,Ansible completed; waiting for verification
+2026-12-29 15:19:18,S4,VERIFIED_RECOVERED,1,25.33,Device is COMPLIANT again
